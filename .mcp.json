@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-tatoeba-sentences": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-tatoeba-sentences"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}

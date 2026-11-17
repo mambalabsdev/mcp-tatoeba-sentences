@@ -1,0 +1,51 @@
+{
+  "name": "@mambalabsdev/mcp-tatoeba-sentences",
+  "version": "1.0.0",
+  "description": "MCP server for Tatoeba Sentences and Audio. Example sentences by language and keyword with translations, audio links, and license. Runs on Apify.",
+  "type": "module",
+  "bin": {
+    "mcp-tatoeba-sentences": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tatoeba",
+    "example sentences",
+    "parallel corpus",
+    "translations",
+    "language learning",
+    "audio",
+    "apify",
+    "clay"
+  ],
+  "author": "Mamba Labs <labs@mambamindsetgrowth.com>",
+  "license": "MIT",
+  "homepage": "https://apify.com/mambalabs/tatoeba-sentences",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-tatoeba-sentences"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "com.mambabuilt/mcp-tatoeba-sentences"
+}
