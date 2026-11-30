@@ -1,7 +1,7 @@
 {
   "name": "mcp-tatoeba-sentences",
   "displayName": "Tatoeba Sentences and Audio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Tatoeba Sentences and Audio. Example sentences by language and keyword with translations, audio links, and license. Runs on Apify.",
   "author": {
     "name": "Mamba Labs",
