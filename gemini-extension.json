@@ -1,0 +1,25 @@
+{
+  "name": "mcp-tatoeba-sentences",
+  "version": "1.0.1",
+  "description": "MCP server for Tatoeba Sentences and Audio. Example sentences by language and keyword with translations, audio links, and license. Runs on Apify.",
+  "mcpServers": {
+    "mcp-tatoeba-sentences": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-tatoeba-sentences"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
