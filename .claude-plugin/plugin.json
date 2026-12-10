@@ -1,0 +1,48 @@
+{
+  "name": "mamba-tatoeba-sentences",
+  "displayName": "Tatoeba Sentences and Audio",
+  "version": "1.0.1",
+  "description": "MCP server for Tatoeba Sentences and Audio. Example sentences by language and keyword with translations, audio links, and license. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/tatoeba-sentences",
+  "repository": "https://github.com/mambalabsdev/mcp-tatoeba-sentences",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tatoeba",
+    "example sentences",
+    "parallel corpus",
+    "translations",
+    "language learning",
+    "audio"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/tatoeba-sentences",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-tatoeba-sentences/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-tatoeba-sentences": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-tatoeba-sentences@1.0.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
