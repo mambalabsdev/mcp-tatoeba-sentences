@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search Tatoeba sentences with translations and audio",
     description:
-      "Give language codes and keywords. Returns one row per Tatoeba sentence from the official API: text, translations in the languages you pick, native speaker audio links, transcriptions, and the license and author of each for attribution. Pay per event on Apify: 0.014 USD per sentence row.",
+      "Give language codes and keywords. Returns one row per Tatoeba sentence from the official API: text, translations in the languages you pick, native speaker audio links, transcriptions, word_count, char_count, a short, medium, or long length_band, and the license and author of each for attribution. Pay per event on Apify: 0.014 USD per sentence row.",
     annotations: {
       title: "Search Tatoeba sentences with translations and audio",
       readOnlyHint: true,

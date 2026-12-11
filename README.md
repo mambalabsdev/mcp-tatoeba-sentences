@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Tatoeba Sentences and Audio actor on Apify. Tat
 
 ## What it does
 
-Give sentence languages, keywords, and translation languages. The actor runs Tatoeba's official sentence search and returns one row per sentence: the text, its translations, native speaker audio links, transcriptions, and the license and author of each, ready for attribution. Each language and keyword pair is one search. Recordings with no license or a non-commercial license are left out unless you ask for them.
+Give sentence languages, keywords, and translation languages. The actor runs Tatoeba's official sentence search and returns one row per sentence: the text, its translations, native speaker audio links, transcriptions, word_count, char_count, a short, medium, or long length_band, and the license and author of each, ready for attribution. Each language and keyword pair is one search. Recordings with no license or a non-commercial license are left out unless you ask for them.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
